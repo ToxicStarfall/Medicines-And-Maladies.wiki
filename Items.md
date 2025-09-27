@@ -9,9 +9,9 @@ status effect and gives some healing.
 ### Poppy Seed
 Crafting material.
 
-<img width="478" height="221" alt="poppy-cracker-recipe" src="https://github.com/user-attachments/assets/6528b875-5cd0-4e96-a7a2-bbc704b2069f" />
+<img width="478" height="228" alt="poppy-seed-recipe" src="https://github.com/user-attachments/assets/e58da845-893c-45aa-bf56-7c59b2fc7089" />
 
 ### Poppy Cracker
 Food item.
 
-<img width="478" height="228" alt="poppy-seed-recipe" src="https://github.com/user-attachments/assets/e58da845-893c-45aa-bf56-7c59b2fc7089" />
+<img width="478" height="221" alt="poppy-cracker-recipe" src="https://github.com/user-attachments/assets/6528b875-5cd0-4e96-a7a2-bbc704b2069f" />
